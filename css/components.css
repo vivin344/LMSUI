@@ -1,0 +1,47 @@
+
+.card{
+  background:#ffffff;
+  padding:24px;
+  border-radius:16px;
+  box-shadow:0 10px 25px rgba(0,0,0,0.12);
+  transition:.3s;
+  margin-bottom:20px;
+}
+
+body.dark .card{
+  background:#1e293b;
+  color:#ffffff;
+}
+
+.card:hover{
+  transform:translateY(-6px);
+  box-shadow:0 18px 40px rgba(0,0,0,0.2);
+}
+
+#dashboardCards{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+  gap:25px;
+}
+
+.btn{
+  background:var(--primary);
+  color:#fff;
+  padding:10px 16px;
+  border:none;
+  border-radius:8px;
+  cursor:pointer;
+}
+
+.btn:hover{
+  background:var(--primary-dark);
+}
+
+.status{
+  font-weight:bold;
+  margin-top:10px;
+}
+.status.active{color:#16a34a}
+.status.completed{color:#64748b}
+.status.pending{color:#f59e0b}
+.status.late{color:#ef4444}
